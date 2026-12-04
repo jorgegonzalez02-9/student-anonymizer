@@ -33,10 +33,8 @@ Student Anonymizer automates the whole round trip on your Mac. Every step can be
 
 ```mermaid
 flowchart LR
-    A["📄 Grades.xlsx<br/>María López García · 7.5"] -->|"Anonymize<br/>(on your Mac)"| B["📄 Grades_anon.xlsx<br/>ALU-001 · 7.5"]
-    B -->|"you give it to the AI"| C(["🤖 Any AI assistant"])
-    C -->|"feedback for ALU-001"| D["📄 Feedback.docx"]
-    D -->|"Reveal<br/>(on your Mac)"| E["📄 Feedback for<br/>María López García"]
+    A["📄 <b>Your file</b><br/>María López García · 7.5"] -->|"Anonymize<br/>on your Mac"| B["🤖 <b>The AI only sees</b><br/>ALU-001 · 7.5"]
+    B -->|"Reveal<br/>on your Mac"| C["📄 <b>Its answer, revealed</b><br/>María López García: great progress!"]
 ```
 
 1. **First run:** choose a password. It encrypts the *vault*, the file that maps each code to a student.

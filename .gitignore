@@ -1,0 +1,15 @@
+# Build output
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+/*.app/
+dist/
+
+# macOS
+.DS_Store
+
+# Local notes that are not part of the project
+solicitud-claude-oss.md
+
+# Never commit real student data: keep test files outside the repository.

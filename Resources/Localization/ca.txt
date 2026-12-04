@@ -1,0 +1,470 @@
+Mantenir
+Nom
+Buidar
+Edat
+Full «%@»: hi ha alumnes en més d'una fila (%@). Si són persones diferents amb el mateix nom, comparteixen codi: afegeix-hi alguna cosa que les distingeixi.
+[TELÈFON]
+Full «%@», cel·la %@
+nom del fitxer o carpeta
+No s'ha pogut llegir el text del fitxer.
+Contrasenya incorrecta.
+El fitxer de la caixa forta està malmès o no és vàlid.
+Aquesta caixa forta es va crear amb una versió més nova de l'app.
+Ja hi ha una caixa forta en aquesta ubicació.
+La contrasenya ha de tenir com a mínim 8 caràcters.
+No s'ha pogut generar la clau de xifratge.
+Error en processar el fitxer: %@
+Marca com a mínim una columna com a «Nom».
+El prefix ha de tenir entre 1 i 6 lletres (A-Z).
+Ja hi ha un alumne que es diu «%@».
+El nom no pot estar buit.
+no es pot obrir
+està protegit amb contrasenya
+propietats del fitxer
+pàgina %d
+té massa pàgines escanejades
+una pàgina no s'ha pogut llegir
+no es pot llegir
+imatge
+La còpia no es pot desar damunt ni dins de l'original. Tria un altre lloc.
+Ja existeix «%@» en aquest lloc. Tria un altre nom per no sobreescriure res.
+format que l'app no pot llegir
+text
+la verificació final ha trobat noms a: %@
+enllaç
+Conté macros, que no s'han revisat.
+Conté objectes incrustats que no s'han pogut revisar.
+No s'ha pogut obrir el document (està malmès o protegit amb contrasenya?).
+gràfic incrustat
+No s'ha pogut llegir una part del document (%@).
+diapositiva %@
+notes de la diapositiva %@
+capçalera
+peu de pàgina
+comentaris
+notes al peu
+document
+DNI o NIE
+Telèfon
+Correu
+Compte bancari
+Data de naixement
+[CORREU]
+[%d anys]
+[DATA]
+Els alumnes d'aquest material apareixen amb codis com %@-001, %@-002… en lloc del seu nom.
+Mantén cada codi exactament igual, amb el guionet i els zeros, i fes-lo servir sempre que et refereixis a un alumne.
+No inventis codis nous, no els abreugis i no intentis endevinar a qui corresponen.
+No modifiquis ni esborris la columna %@.
+Si retornes un fitxer, conserva els codis a la mateixa columna.
+Fitxer anonimitzat
+Fitxer revelat
+Carpeta anonimitzada
+Carpeta revelada
+Text anonimitzat
+Text revelat
+Els fitxers .xls antics no són compatibles. Obre'l a l'Excel i desa'l com a .xlsx.
+Exporta el fitxer de Numbers a Excel (.xlsx) o CSV.
+Format no compatible. Fes servir .xlsx o .csv.
+No s'ha pogut obrir «%@» com a Excel. Està malmès o protegit amb contrasenya?
+El fitxer no sembla un llibre d'Excel vàlid.
+No s'ha trobat cap full de càlcul al fitxer.
+nom del full
+Full «%@», fórmules i capçaleres
+gràfic
+quadres de text
+taula dinàmica
+Conté taules dinàmiques: s'han buidat i l'Excel les refarà en obrir el fitxer.
+L'app no pot llegir fitxers .%@. Fes servir Excel, CSV, Word, PowerPoint, PDF, text o imatges.
+Desar la còpia anonimitzada
+Tria un altre nom: aquest és el fitxer original.
+Anàlisi cancel·lada.
+S'ha cancel·lat. No s'ha desat cap còpia.
+Arrossega aquí un fitxer o una carpeta
+Excel, CSV, Word, PowerPoint, text, PDF, imatges o una carpeta sencera. Els noms se substituiran per codis com ALU-001.
+Files de dades: %d · Columnes: %d
+Full
+Fila de capçaleres: %d
+Anonimitzar i desar…
+Afegir columna de còpia xifrada
+Desa cada nom xifrat amb la teva contrasenya dins del mateix fitxer. Si algun dia perds la caixa forta, l'app pot recuperar-ne els noms. La IA no la pot llegir.
+Amagar DNI, telèfons, correus, comptes i dates de naixement
+A totes les cel·les, encara que la columna no es digui així. No es poden revelar després.
+Buscar també persones que no són a la caixa forta
+Pares, professors o alumnes d'altres classes. Es pot equivocar: sempre et pregunta.
+Què faig amb cada columna?
+«Nom» identifica l'alumne (pots marcar Nom i Cognoms). «Buidar» esborra dades que la IA no necessita. «Edat» canvia una data de naixement pels anys.
+(sense capçalera)
+ex.: %@
+Les columnes %@ s'uniran en un sol nom. El codi anirà a la columna %@ i les altres quedaran buides.
+Fitxer anonimitzat i verificat
+Encara no el comparteixis: la verificació final ha trobat noms en aquestes parts del fitxer.
+Alumnes al fitxer
+Nous a la caixa forta
+Canvis en altres cel·les i parts
+Dades personals amagades
+Cel·les buidades
+Dates canviades per l'edat
+Noms dubtosos que has deixat
+Columna de còpia
+Revisa això abans de compartir el fitxer:
+Mostrar al Finder
+Fitxers: %d · Carpetes: %d
+Fitxer
+Analitzant…
+Aprendre noms de les llistes d'Excel o CSV de la carpeta
+Si hi ha una llista amb columnes com «Nom» i «Cognoms», aquests alumnes s'afegeixen a la caixa forta i la llista s'anonimitza.
+Cada subcarpeta és un alumne
+Per a carpetes organitzades així: «María López García», «Juan Pérez»… El nom de cada subcarpeta de primer nivell s'afegeix a la caixa forta.
+Revisar també el contingut dels fitxers
+Canvia els noms dins d'Excel, CSV, Word, PowerPoint i fitxers de text.
+Es crea una còpia. L'original no es modifica.
+Crear còpia anonimitzada…
+Vista prèvia
+canvien de nom
+es revisen per dins
+noms dubtosos
+dades personals
+S'afegirà a la caixa forta 1 alumne nou:
+S'afegiran a la caixa forta %d alumnes nous:
+Comprova que tots són alumnes: qualsevol subcarpeta de primer nivell (per exemple «Material comú») es tractaria com un nom.
+No s'ha trobat cap codi conegut als noms.
+Cap nom de fitxer o carpeta conté alumnes de la caixa forta.
+… i %d més.
+Es veuen noms o dades personals en aquests PDF o imatges: no es copien.
+Es veuen noms o dades personals en aquests PDF o imatges, i es copien perquè així ho has triat.
+Es copien sense poder-los revisar. Obre'ls i comprova que no porten noms:
+PDF o imatges sense noms detectats: %d. La lletra manuscrita o borrosa es pot escapar: fes-hi una ullada.
+Detalls que convé mirar:
+No es copien perquè no s'han pogut revisar (podrien portar noms):
+Còpia amb noms creada
+Còpia anonimitzada i verificada
+Noms de fitxer o carpeta canviats
+Canvis dins dels fitxers
+Recuperats de la còpia xifrada
+Àlies omesos
+Fitxers ocults omesos
+S'han copiat sense canvis perquè no s'han pogut processar:
+Anonimitzador d'Alumnes
+Configuració
+Caixa forta
+Bloquejar
+Secció
+Bloquejar la caixa forta
+Tria un fitxer o una carpeta
+Triar
+Crear
+Triar…
+Canviar…
+Tancar
+Classe (opcional), p. ex. 3rB 2026-27
+Cancel·lar
+Copiar instruccions per a la IA
+Substituir per %@
+Tapar amb %@
+Deixar com està
+Diverses decisions
+És un altre alumne
+Afegir «%@» a la caixa forta
+Veure'n menys
+Veure els %d i decidir un per un
+1 vegada
+%d vegades
+persona que no és a la caixa forta
+pot ser 1 alumne
+pot ser %d alumnes
+Revisa els noms dubtosos
+Per a tots:
+Tapar
+Deixar com estan
+Proposta de l'app
+Aplicar i desar…
+Restaurar una còpia
+Crea la teva caixa forta
+Desbloqueja la teva caixa forta
+Escriu la contrasenya de «%@». Si ja hi havia una caixa forta en aquest Mac, es desa a part.
+La caixa forta desa, xifrat i només en aquest Mac, quin codi correspon a cada alumne. Tria una contrasenya segura.
+Introdueix la contrasenya per treballar amb els noms dels teus alumnes.
+Contrasenya
+Repeteix la contrasenya
+Com a mínim 8 caràcters
+Millor una frase de 14 o més
+Les dues contrasenyes coincideixen
+Si oblides la contrasenya no hi haurà manera de recuperar els noms. Apunta-la en un lloc segur.
+Restaurar
+Crear caixa forta
+Desbloquejar
+Fer servir Touch ID
+Restaurar des d'una còpia de seguretat…
+Tria la còpia de la caixa forta (.json)
+No s'ha pogut fer servir Touch ID. Escriu la contrasenya.
+Anonimitzar
+Revelar
+Text
+Alumnes
+Historial
+La caixa forta està bloquejada.
+desbloquejar la caixa forta d'alumnes
+No s'ha pogut fer la còpia automàtica: %@
+El porta-retalls no conté text
+Text anonimitzat al porta-retalls
+Noms revelats al porta-retalls
+Hi ha noms dubtosos: revisa'ls a l'app
+No hi ha cap alumne conegut al text
+No hi ha cap codi conegut al text
+Instruccions copiades
+Desar la còpia amb els noms reals
+Carpeta
+Treure la columna de còpia xifrada
+Ja no cal a la versió amb noms. Abans de treure-la es fa servir per recuperar els alumnes que faltin a la caixa forta.
+Revelar noms i desar…
+Arrossega aquí el que t'ha retornat la IA
+Aquest material es va anonimitzar amb una altra caixa forta o amb una contrasenya anterior.
+Per no posar noms equivocats, escriu la contrasenya que feies servir llavors.
+Contrasenya anterior
+No s'ha trobat cap codi conegut al fitxer.
+Noms revelats
+Codis substituïts
+Alumnes diferents
+Obrir
+Aquest material es va anonimitzar amb una altra caixa forta: els noms s'han tret de la seva pròpia còpia xifrada.
+Codis que no són a la teva caixa forta (s'han deixat igual). Potser la IA se n'ha inventat algun:
+Què has anonimitzat i revelat. Es desa xifrat dins de la caixa forta i només conté codis.
+Buscar fitxer o alumne
+Data
+Acció
+Dubtosos sense tapar
+Encara no hi ha res.
+Esborrar historial…
+Esborrar tot l'historial?
+Esborrar
+Els alumnes i els seus codis no es toquen. No es pot desfer.
+Seguretat
+Desbloquejar amb Touch ID
+La contrasenya es desa xifrada amb una clau del xip de seguretat d'aquest Mac que només es fa servir amb la teva empremta. Si canvien les empremtes registrades, es desactiva.
+Aquest Mac no té Touch ID o no està configurat.
+Bloquejar després de no fer-la servir
+1 minut
+%d minuts
+Mai
+Sempre es bloqueja en bloquejar la pantalla, en adormir el Mac o en canviar d'usuari.
+Contrasenya de la caixa forta
+Còpies de seguretat automàtiques
+Desactivades
+Tria on desar les còpies xifrades (per exemple, a iCloud Drive o en un USB)
+Desactivar
+Cada
+dia
+setmana
+mes
+Conservar les últimes %d
+Última còpia
+Copiar ara
+Les còpies continuen xifrades amb la teva contrasenya. Una còpia s'obre amb la contrasenya que tenies quan es va fer.
+Exportar còpia…
+Restaurar…
+Per restaurar una còpia, bloqueja la caixa forta (⌘L) i tria «Restaurar des d'una còpia de seguretat».
+Accés ràpid
+Icona a la barra de menús
+L'app continua oberta en tancar la finestra.
+Dreceres de teclat a qualsevol app
+⌃⌥⌘A anonimitza el porta-retalls · ⌃⌥⌘R el revela
+També pots seleccionar text en una altra app i triar Serveis › Anonimitzar text. Si no apareix, activa'l a Configuració del Sistema › Teclat › Dreceres de teclat › Serveis › Text.
+Codis
+Prefix dels codis nous
+Desar
+Els codis que ja existeixen no canvien.
+activar el desbloqueig amb Touch ID
+Desa una còpia xifrada de la teva caixa forta
+Còpia desada a %@.
+Canviar la contrasenya
+Contrasenya actual
+Contrasenya nova (8 caràcters o més)
+Repeteix la contrasenya nova
+Els fitxers i còpies que ja hagis creat continuen protegits amb la contrasenya anterior: no l'oblidis del tot. Mentre tinguis aquesta caixa forta, l'app els obre sense demanar-te-la.
+Canviar
+Contrasenya canviada. Fes una còpia de seguretat nova.
+La teva caixa forta
+Alumnes: %d · xifrada amb AES-256 · només en aquest Mac
+Classe
+Totes les classes
+Sense classe
+Buscar
+Codi
+Classes
+Afegit
+Editar…
+Assignar a una classe…
+Són el mateix alumne: unir
+Esborrar…
+Encara no hi ha alumnes. Anonimitza la teva primera llista i apareixeran aquí.
+Afegir
+Buscar duplicats…
+Esborrar la classe…
+Assignar a una classe
+Assignar
+Esborrar 1 alumne?
+Esborrar %d alumnes?
+Esborrar la classe «%@»?
+Els seus codis ja no es podran revelar amb aquesta caixa forta. No es pot desfer.
+Alumnes que s'esborraran (només són en aquesta classe): %d. Alumnes que continuen a la caixa forta, en les seves altres classes: %d. Els codis esborrats ja no es podran revelar. No es pot desfer.
+Esborrar també les còpies automàtiques anteriors (%d)
+Si no, els alumnes esborrats continuaran dins d'aquestes còpies xifrades. Després es fa una còpia nova.
+Els fitxers anonimitzats amb columna o carpeta de còpia, i les còpies que hagis exportat tu, també conserven els seus noms xifrats.
+Editar %@
+Afegir alumne
+També se li diu
+Pepe, M. José (separats per comes)
+3rB 2026-27 (separades per comes)
+El codi no canvia. Escriu «Cognoms, Nom» si vols indicar quin és quin.
+Possibles duplicats
+En unir dos alumnes, els dos codis continuen funcionant i es revelen amb el nom que triïs.
+No se n'ha trobat cap.
+Unir
+Conservar «%@»
+Són diferents
+No hi ha text seleccionat.
+No hi ha res a canviar al text
+Anonimitzar el porta-retalls
+Revelar el porta-retalls
+Obrir l'Anonimitzador
+Sortir
+Copiat
+Mode
+Amagar dades personals
+Buscar altres persones
+Text original
+Enganxar
+Per a la IA
+Amb noms
+Copiar
+Aquí apareixerà el resultat.
+Dades personals amagades: %d
+El text amb noms es copia només en aquest Mac, sense passar pel porta-retalls universal.
+Full «%@»: la fila de capçaleres sembla un alumne («%@»). Si la llista no té capçaleres, posa la fila 0.
+Full «%@»: sense fila de capçaleres no es pot afegir la columna de còpia.
+Sense capçaleres
+«%@» sembla un alumne, no una capçalera. Si la llista no té capçaleres, baixa la fila de capçaleres a 0.
+%d a mà
+Obrir l'original
+Actualitzar «%@» amb el que hi ha marcat
+En revelar sortirà %@
+Així quedarà la còpia
+Esborrar el perfil «%@»
+Canviar el nom
+Comentaris, gràfics i capçaleres
+Conté imatges, vídeos o sons que no s'han pogut revisar (%d).
+Còpia
+Copiar-los tal com són
+Deixa igual els textos entre claudàtors, com %@: són dades ocultes.
+El nom del centre, un sobrenom, una adreça… Escriu l'etiqueta que veurà la IA (per exemple, CENTRE) o el codi d'un alumne.
+En aquesta pàgina dels altres PDF i imatges
+A totes les pàgines d'aquest fitxer
+Escriu com a mínim dues lletres o números.
+Aquests fitxers queden fora de la còpia. De les altres fotos es treuen la ubicació i les altres dades ocultes.
+Etiqueta
+Gestionar perfils…
+Desar el que hi ha marcat com a perfil…
+Desar perfil
+Desar…
+Imatges incrustades: %d, amb noms tapats en %d. La lletra manuscrita o borrosa es pot escapar: fes-hi un cop d'ull.
+L'app no pot llegir aquest format.
+L'app ja fa servir l'etiqueta %@ per a una altra cosa. Tria'n una altra.
+L'afegeix a les teves paraules i torna a preparar la còpia
+L'etiqueta %@ porta el nom d'un alumne. Tria'n una altra.
+La propera vegada que obris un fitxer amb les mateixes columnes, sortiran ja marcades.
+La verificació final ha trobat noms a: %@
+Portava fitxers adjunts a dins: no es copien.
+Portava comentaris (%d): no es copien.
+Els noms continuaran a la vista. De les fotos es treuen la ubicació i les altres dades ocultes.
+Res (en negre)
+No copiar-los
+No hi ha canvis en aquest full.
+No hi ha canvis.
+No la comparteixis encara:
+No es copia: %@.
+No es copia: s'hi veuen noms.
+No es recupera: una altra paraula fa servir la mateixa etiqueta
+No tapar mai
+No tornar a preguntar per «%@»
+Nom del perfil, p. ex. Notes de la plataforma
+OCULT
+Original
+PDF i imatges amb noms tapats. Fes-hi un cop d'ull: la lletra manuscrita es pot escapar.
+PDF i imatges en què es taparan noms:
+PDF i imatges on es vegin noms
+Paraula o frase
+Paraula que ha quedat a la vista
+Paraules
+Paraules que l'app confon amb alumnes: un autor, un carrer, el nom del centre. El nom complet d'un alumne es tapa sempre.
+Perfil desat
+Perfil: %@
+Perfil: cap
+Perfils
+Posar a sobre: %@
+Posar a sobre: res
+En pots enganxar diverses, una per línia
+Pàgina %d de %d
+Pàgina anterior
+Pàgina següent
+Treure
+Treure de la llista
+Treure «%@» de la llista
+Requadre
+Requadre posat als altres fitxers
+Requadre posat a totes les pàgines
+Requadres afegits a mà: %d. Fes clic en un per canviar-lo.
+Recorda què cal fer amb les columnes dels fitxers que es repeteixen
+Repetir
+S'apliquen a tot arreu: fitxers, carpetes, PDF, imatges i text. Tant són les majúscules, els accents i els guionets. Es desen xifrades a la caixa forta.
+Es copia sense revisar: %@.
+Es copia tal com és, amb els noms a la vista.
+Es recupera en revelar
+Mida
+Tapar els noms
+Tapar sempre
+Tapar sempre «%@»
+Encara no n'hi ha cap.
+Encara no s'ha desat res. A l'esquerra, el teu original; a la dreta, la còpia.
+Les teves paraules
+Veure l'original i la còpia abans de desar
+Veure només el que canvia
+Ja hi ha un perfil que es diu «%@».
+amb canvis
+conté massa imatges
+cal mirar-ho
+imatge %d
+imatge incrustada %@
+l'app no pot desar imatges .%@
+no es copia
+no s'ha pogut desar el PDF
+no s'ha pogut desar la imatge
+no s'ha pogut tapar del tot un nom
+s'assembla al nom d'un alumne (llegit d'una imatge)
+sense canvis
+vídeo, àudio o foto sense processar: pot portar a dins la ubicació o altres dades
+«%@» és com es diu un alumne (%@): no es pot deixar a la vista.
+«%@» és a l'altra llista. Treu-la d'allà primer.
+«%@» ja és a la llista.
+Hi falta res?
+Es veu algun nom, potser escrit a mà? Arrossega-hi per sobre per tapar-lo.
+Cada pàgina es converteix en una imatge amb els noms coberts pel seu codi, i porta el text a sota perquè la IA el pugui llegir. Conserva els enllaços, els formularis i els marcadors, amb els noms canviats. De les fotos es treuen la ubicació i les altres dades ocultes.
+Excel, CSV, Word, PowerPoint, text, PDF, imatges o una carpeta amb codis com ALU-001. Es desarà una còpia amb els noms reals.
+Desar xifrat el que es tapa, per poder-ho revelar
+L'app buscarà els codis (ALU-001, ALU-002…) en noms de fitxers, fulls, cel·les, textos, PDF i imatges, encara que la IA els hagi escrit amb un altre guionet, i els canviarà pel nom real. El que es va tapar en un PDF o una imatge es torna a veure tal com era si viatja xifrat a dins.
+L'app no pot revelar fitxers .%@. Fes servir Excel, CSV, Word, PowerPoint, text, PDF o imatges.
+PDF i imatges que es tornen a veure tal com eren
+Va dins del mateix PDF o imatge, xifrat amb la teva contrasenya, com la columna de còpia xifrada de l'Excel. La IA no ho pot llegir. En revelar, cada nom es torna a veure tal com era.
+camp «%@»
+marcadors
+L'app no pot estar segura d'aquests casos. Tria què fer amb cadascun. A l'Excel, el Word i el text, el que tapis amb %@ no es podrà revelar després; als PDF i les imatges, sí.
+A qualsevol part del fitxer. Als PDF i les imatges es poden revelar després; a la resta, no.
+Cada telèfon, DNI, correu, IBAN, data de naixement o nom tapat porta el seu número, com [TELÈFON-1], i es desa xifrat a la caixa forta per poder-lo revelar.
+Dades tapades
+A qualsevol part del fitxer. Cada dada porta el seu número, com [TELÈFON-1], i en revelar torna a ser la d'abans.
+A totes les cel·les, encara que la columna no es digui així. Cada dada porta el seu número, com [TELÈFON-1], i en revelar torna a ser la d'abans.
+Desades a la caixa forta
+L'app no pot estar segura d'aquests casos. Tria què fer amb cadascun. El que tapis porta el seu número, com [NOMBRE-1], i es pot revelar després.
+Les etiquetes dels fitxers que ja hagis anonimitzat deixaran de poder-se revelar. Els números no es tornen a fer servir. No es pot desfer.
+Poder revelar les dades tapades
+Vols esborrar les dades tapades desades?

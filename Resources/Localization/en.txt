@@ -1,0 +1,470 @@
+Keep
+Name
+Clear
+Age
+Sheet “%@”: some students appear in more than one row (%@). If they are different people with the same name, they share a code: add something to tell them apart.
+[PHONE]
+Sheet “%@”, cell %@
+file or folder name
+The text of the file could not be read.
+Wrong password.
+The vault file is damaged or not valid.
+This vault was created with a newer version of the app.
+There is already a vault in that location.
+The password must have at least 8 characters.
+The encryption key could not be generated.
+Error processing the file: %@
+Mark at least one column as “Name”.
+The prefix must have 1 to 6 letters (A-Z).
+There is already a student called “%@”.
+The name cannot be empty.
+it cannot be opened
+it is password protected
+file properties
+page %d
+it has too many scanned pages
+a page could not be read
+it cannot be read
+image
+The copy cannot be saved over the original or inside it. Choose another place.
+“%@” already exists there. Choose another name so nothing is overwritten.
+format the app cannot read
+text
+the final check found names in: %@
+link
+It contains macros, which have not been reviewed.
+It contains embedded objects that could not be reviewed.
+The document could not be opened (is it damaged or password protected?).
+embedded chart
+A part of the document could not be read (%@).
+slide %@
+notes of slide %@
+header
+footer
+comments
+footnotes
+document
+DNI or NIE
+Phone
+Email
+Bank account
+Date of birth
+[EMAIL]
+[%d years old]
+[DATE]
+The students in this material appear with codes such as %@-001, %@-002… instead of their names.
+Keep every code exactly as it is, with its hyphen and zeros, and use it whenever you refer to a student.
+Do not invent new codes, do not shorten them and do not try to guess who they belong to.
+Do not modify or delete the column %@.
+If you return a file, keep the codes in the same column.
+File anonymized
+File revealed
+Folder anonymized
+Folder revealed
+Text anonymized
+Text revealed
+Old .xls files are not supported. Open it in Excel and save it as .xlsx.
+Export the Numbers file to Excel (.xlsx) or CSV.
+Unsupported format. Use .xlsx or .csv.
+“%@” could not be opened as Excel. Is it damaged or password protected?
+The file does not look like a valid Excel workbook.
+No spreadsheet was found in the file.
+sheet name
+Sheet “%@”, formulas and headers
+chart
+text boxes
+pivot table
+It contains pivot tables: they have been emptied and Excel will rebuild them when the file is opened.
+The app cannot read .%@ files. Use Excel, CSV, Word, PowerPoint, PDF, text or images.
+Save the anonymized copy
+Choose another name: that is the original file.
+Analysis cancelled.
+Cancelled. No copy has been saved.
+Drop a file or folder here
+Excel, CSV, Word, PowerPoint, text, PDF, images or a whole folder. Names will be replaced with codes such as ALU-001.
+Data rows: %d · Columns: %d
+Sheet
+Header row: %d
+Anonymize and save…
+Add encrypted backup column
+Stores each name, encrypted with your password, inside the file itself. If you ever lose the vault, the app can recover the names from it. The AI cannot read it.
+Hide ID numbers, phones, emails, accounts and dates of birth
+In every cell, whatever the column is called. They cannot be revealed later.
+Also look for people who are not in the vault
+Parents, teachers or students from other classes. It can be wrong: it always asks you.
+What should I do with each column?
+“Name” identifies the student (you can mark first name and surname). “Clear” deletes data the AI does not need. “Age” replaces a date of birth with the years.
+(no header)
+e.g. %@
+Columns %@ will be joined into one name. The code goes in column %@ and the others will be left empty.
+File anonymized and verified
+Do not share it yet: the final check found names in these parts of the file.
+Students in the file
+New in the vault
+Changes in other cells and parts
+Personal data hidden
+Cells cleared
+Dates replaced with age
+Doubtful names you kept
+Backup column
+Review this before sharing the file:
+Show in Finder
+Files: %d · Folders: %d
+File
+Analyzing…
+Learn names from the Excel or CSV lists in the folder
+If there is a list with columns such as “Name” and “Surname”, those students are added to the vault and the list is anonymized.
+Each subfolder is a student
+For folders organized like this: “María López García”, “Juan Pérez”… The name of each first-level subfolder is added to the vault.
+Also review the contents of the files
+Changes names inside Excel, CSV, Word, PowerPoint and text files.
+A copy is created. The original is not modified.
+Create anonymized copy…
+Preview
+renamed
+reviewed inside
+doubtful names
+personal data
+1 new student will be added to the vault:
+%d new students will be added to the vault:
+Check that all of them are students: any first-level subfolder (for example “Shared material”) would be treated as a name.
+No known code was found in the names.
+No file or folder name contains students from the vault.
+… and %d more.
+Names or personal data are visible in these PDFs or images: they are not copied.
+Names or personal data are visible in these PDFs or images, and they are copied because you chose so.
+Copied without being able to review them. Open them and check they have no names:
+PDFs or images with no names detected: %d. Handwriting or blurry text can be missed: have a look at them.
+Details worth checking:
+Not copied because they could not be reviewed (they might contain names):
+Copy with names created
+Anonymized copy created and verified
+File or folder names changed
+Changes inside the files
+Recovered from the encrypted backup
+Shortcuts skipped
+Hidden files skipped
+Copied unchanged because they could not be processed:
+Student Anonymizer
+Settings
+Vault
+Lock
+Section
+Lock the vault
+Choose a file or folder
+Choose
+Create
+Choose…
+Change…
+Close
+Class (optional), e.g. 3B 2026-27
+Cancel
+Copy instructions for the AI
+Replace with %@
+Mask with %@
+Leave as is
+Several decisions
+It is another student
+Add “%@” to the vault
+Show less
+Show all %d and decide one by one
+once
+%d times
+person who is not in the vault
+could be 1 student
+could be %d students
+Review the doubtful names
+For all:
+Mask
+Leave as they are
+App’s suggestion
+Apply and save…
+Restore a copy
+Create your vault
+Unlock your vault
+Type the password of “%@”. If there was already a vault on this Mac, it is kept aside.
+The vault stores, encrypted and only on this Mac, which code belongs to each student. Choose a strong password.
+Enter your password to work with your students’ names.
+Password
+Repeat the password
+At least 8 characters
+Better a phrase of 14 or more
+Both passwords match
+If you forget the password there will be no way to recover the names. Write it down somewhere safe.
+Restore
+Create vault
+Unlock
+Use Touch ID
+Restore from a backup…
+Choose the vault backup (.json)
+Touch ID could not be used. Type the password.
+Anonymize
+Reveal
+Text
+Students
+History
+The vault is locked.
+unlock the student vault
+The automatic backup failed: %@
+The clipboard has no text
+Anonymized text on the clipboard
+Revealed names on the clipboard
+There are doubtful names: review them in the app
+There is no known student in the text
+There is no known code in the text
+Instructions copied
+Save the copy with the real names
+Folder
+Remove the encrypted backup column
+It is no longer needed in the version with names. Before removing it, it is used to recover students missing from the vault.
+Reveal names and save…
+Drop here what the AI gave you back
+This material was anonymized with another vault or with a previous password.
+To avoid showing the wrong names, type the password you used at the time.
+Previous password
+No known code was found in the file.
+Names revealed
+Codes replaced
+Different students
+Open
+This material was anonymized with another vault: the names were taken from its own encrypted backup.
+Codes that are not in your vault (left unchanged). The AI may have made some up:
+What you have anonymized and revealed. It is stored encrypted inside the vault and only contains codes.
+Search file or student
+Date
+Action
+Doubtful, not masked
+Nothing here yet.
+Clear history…
+Clear the whole history?
+Delete
+Students and their codes are not affected. This cannot be undone.
+Security
+Unlock with Touch ID
+The password is stored encrypted with a key from this Mac’s security chip that only works with your fingerprint. If the enrolled fingerprints change, it is turned off.
+This Mac has no Touch ID or it is not set up.
+Lock after not using it for
+1 minute
+%d minutes
+Never
+It always locks when the screen locks, the Mac sleeps or the user changes.
+Vault password
+Automatic backups
+Off
+Choose where to keep the encrypted copies (for example, iCloud Drive or a USB drive)
+Turn off
+Every
+day
+week
+month
+Keep the last %d
+Last backup
+Back up now
+Copies stay encrypted with your password. A copy opens with the password you had when it was made.
+Export copy…
+Restore…
+To restore a copy, lock the vault (⌘L) and choose “Restore from a backup”.
+Quick access
+Menu bar icon
+The app stays open when you close the window.
+Keyboard shortcuts in any app
+⌃⌥⌘A anonymizes the clipboard · ⌃⌥⌘R reveals it
+You can also select text in another app and choose Services › Anonymize text. If it does not appear, turn it on in System Settings › Keyboard › Keyboard Shortcuts › Services › Text.
+Codes
+Prefix of new codes
+Save
+Existing codes do not change.
+turn on unlocking with Touch ID
+Save an encrypted copy of your vault
+Copy saved to %@.
+Change the password
+Current password
+New password (8 characters or more)
+Repeat the new password
+Files and copies you have already created are still protected with the previous password: do not forget it altogether. While you have this vault, the app opens them without asking.
+Change
+Password changed. Make a new backup.
+Your vault
+Students: %d · encrypted with AES-256 · only on this Mac
+Class
+All classes
+No class
+Search
+Code
+Classes
+Added
+Edit…
+Assign to a class…
+They are the same student: merge
+Delete…
+There are no students yet. Anonymize your first list and they will appear here.
+Add
+Find duplicates…
+Delete the class…
+Assign to a class
+Assign
+Delete 1 student?
+Delete %d students?
+Delete the class “%@”?
+Their codes can no longer be revealed with this vault. This cannot be undone.
+Students to be deleted (only in this class): %d. Students who stay in the vault, in their other classes: %d. The deleted codes can no longer be revealed. This cannot be undone.
+Also delete the earlier automatic backups (%d)
+Otherwise, the deleted students will still be inside those encrypted copies. A new copy is made afterwards.
+Anonymized files with a backup column or folder, and any copies you exported yourself, also keep their encrypted names.
+Edit %@
+Add student
+Also known as
+Pepe, Mª José (separated by commas)
+3B 2026-27 (separated by commas)
+The code does not change. Type “Surname, Name” to tell which is which.
+Possible duplicates
+When you merge two students, both codes keep working and are revealed with the name you choose.
+None found.
+Merge
+Keep “%@”
+They are different
+No text selected.
+There is nothing to change in the text
+Anonymize clipboard
+Reveal clipboard
+Open Anonymizer
+Quit
+Copied
+Mode
+Hide personal data
+Look for other people
+Original text
+Paste
+For the AI
+With names
+Copy
+The result will appear here.
+Personal data hidden: %d
+Text with names is copied only on this Mac, without using Universal Clipboard.
+Sheet “%@”: the header row looks like a student (“%@”). If the list has no headers, set the row to 0.
+Sheet “%@”: without a header row the backup column cannot be added.
+No headers
+“%@” looks like a student, not a header. If the list has no headers, lower the header row to 0.
+%d by hand
+Open the original
+Update “%@” with the current marks
+It will be revealed as %@
+This is how the copy will look
+Delete the profile “%@”
+Rename
+Comments, charts and headers
+Contains images, videos or sounds that could not be checked (%d).
+Copy
+Copy them as they are
+Leave any text in square brackets, such as %@, unchanged: it is hidden data.
+The school's name, a nickname, an address… Type the label the AI will see (for example, SCHOOL) or a student's code.
+On this page of the other PDFs and images
+On every page of this file
+Type at least two letters or digits.
+Those files are left out of the copy. Location and other hidden data are removed from the remaining photos.
+Label
+Manage profiles…
+Save the current marks as a profile…
+Save profile
+Save…
+Embedded images: %d, with names covered in %d. Handwriting or blurry text may be missed: have a look at them.
+The app cannot read this format.
+The app already uses the label %@ for something else. Choose another one.
+Adds it to your words and prepares the copy again
+The label %@ contains a student's name. Choose another one.
+The next time you open a file with the same columns, they will already be marked.
+The final check found names in: %@
+It had attached files inside: they are not copied.
+It had comments (%d): they are not copied.
+The names will remain visible. Location and other hidden data are removed from photos.
+Nothing (in black)
+Do not copy them
+There are no changes in this sheet.
+There are no changes.
+Do not share it yet:
+Not copied: %@.
+Not copied: names are visible.
+Cannot be restored: another word uses the same label
+Never hide
+Stop asking about “%@”
+Profile name, e.g. Grades from the platform
+HIDDEN
+Original
+PDFs and images with covered names. Have a look at them: handwriting may be missed.
+PDFs and images in which names will be covered:
+PDFs and images where names are visible
+Word or phrase
+Word that is still visible
+Words
+Words the app mistakes for students: an author, a street, the school's name. A student's full name is always hidden.
+Profile saved
+Profile: %@
+Profile: none
+Profiles
+Write on top: %@
+Write on top: nothing
+You can paste several, one per line
+Page %d of %d
+Previous page
+Next page
+Remove
+Remove from the list
+Remove “%@” from the list
+Box
+Box added to the other files
+Box added to every page
+Boxes added by hand: %d. Click one to change it.
+Remembers what to do with the columns of recurring files
+Repeat
+They apply everywhere: files, folders, PDFs, images and text. Capitals, accents and hyphens do not matter. They are stored encrypted in the vault.
+Copied without checking: %@.
+Copied as it is, with the names visible.
+Restored when revealing
+Size
+Cover the names
+Always hide
+Always hide “%@”
+There are none yet.
+Nothing has been saved yet. Your original is on the left; the copy is on the right.
+Your words
+See original and copy before saving
+Show only what changes
+There is already a profile called “%@”.
+with changes
+contains too many images
+needs a look
+image %d
+embedded image %@
+the app cannot save .%@ images
+not copied
+the PDF could not be saved
+the image could not be saved
+a name could not be fully covered
+looks like a student's name (read from an image)
+no changes
+video, audio or raw photo: it may contain the location or other data
+“%@” is a student's name (%@): it cannot be left visible.
+“%@” is in the other list. Remove it from there first.
+“%@” is already in the list.
+Anything missing?
+Can you see a name, perhaps handwritten? Drag over it to cover it.
+Each page becomes an image with the names covered by their code, with the text underneath so the AI can read it. It keeps its links, forms and bookmarks, with the names changed. Location and other hidden data are removed from photos.
+Excel, CSV, Word, PowerPoint, text, PDF, images or a folder with codes such as ALU-001. A copy with the real names will be saved.
+Keep what is covered, encrypted, so it can be revealed
+The app will look for the codes (ALU-001, ALU-002…) in file names, sheets, cells, texts, PDFs and images, even if the AI wrote them with another dash, and will replace them with the real name. What was covered in a PDF or an image is shown again exactly as it was if it travels encrypted inside.
+The app cannot reveal .%@ files. Use Excel, CSV, Word, PowerPoint, text, PDF or images.
+PDFs and images shown again exactly as they were
+It goes inside the PDF or image itself, encrypted with your password, like the Excel backup column. The AI cannot read it. When revealing, each name is shown again exactly as it was.
+field “%@”
+bookmarks
+The app cannot be sure about these cases. Choose what to do with each one. In Excel, Word and text, whatever you cover with %@ cannot be revealed later; in PDFs and images, it can.
+Anywhere in the file. In PDFs and images they can be revealed later; elsewhere, they cannot.
+Each hidden phone number, ID, email, IBAN, date of birth or name gets its own number, such as [PHONE-1], and is stored encrypted in the vault so it can be revealed.
+Hidden data
+Anywhere in the file. Each item gets its own number, such as [PHONE-1], and becomes the original again when revealed.
+In every cell, even if the column is not called that. Each item gets its own number, such as [PHONE-1], and becomes the original again when revealed.
+Stored in the vault
+The app cannot be sure about these cases. Choose what to do with each one. Whatever you cover gets its own number, such as [NOMBRE-1], and can be revealed later.
+The labels in files you have already anonymized will no longer be revealable. The numbers are never reused. This cannot be undone.
+Allow revealing hidden data
+Delete the stored hidden data?

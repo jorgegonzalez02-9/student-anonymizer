@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>es</string>
+    <key>CFBundleDisplayName</key>
+    <string>Anonimizador de Alumnos</string>
+    <key>CFBundleName</key>
+    <string>Anonimizador</string>
+    <key>CFBundleExecutable</key>
+    <string>Anonimizador</string>
+    <key>CFBundleIdentifier</key>
+    <string>local.anonimizador-alumnos</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>2.1</string>
+    <key>CFBundleVersion</key>
+    <string>4</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>13.0</string>
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.education</string>
+    <key>CFBundleLocalizations</key>
+    <array>
+        <string>es</string>
+        <string>ca</string>
+        <string>en</string>
+    </array>
+    <key>LSHasLocalizedDisplayName</key>
+    <true/>
+    <key>NSFaceIDUsageDescription</key>
+    <string>Desbloquear la bóveda de alumnos.</string>
+    <key>NSServices</key>
+    <array>
+        <dict>
+            <key>NSMenuItem</key>
+            <dict>
+                <key>default</key>
+                <string>Anonimizar texto</string>
+            </dict>
+            <key>NSMessage</key>
+            <string>anonymizeText</string>
+            <key>NSPortName</key>
+            <string>Anonimizador de Alumnos</string>
+            <key>NSRequiredContext</key>
+            <dict/>
+            <key>NSSendTypes</key>
+            <array>
+                <string>NSStringPboardType</string>
+                <string>public.utf8-plain-text</string>
+            </array>
+            <key>NSReturnTypes</key>
+            <array>
+                <string>NSStringPboardType</string>
+                <string>public.utf8-plain-text</string>
+            </array>
+        </dict>
+        <dict>
+            <key>NSMenuItem</key>
+            <dict>
+                <key>default</key>
+                <string>Revelar nombres</string>
+            </dict>
+            <key>NSMessage</key>
+            <string>revealText</string>
+            <key>NSPortName</key>
+            <string>Anonimizador de Alumnos</string>
+            <key>NSRequiredContext</key>
+            <dict/>
+            <key>NSSendTypes</key>
+            <array>
+                <string>NSStringPboardType</string>
+                <string>public.utf8-plain-text</string>
+            </array>
+            <key>NSReturnTypes</key>
+            <array>
+                <string>NSStringPboardType</string>
+                <string>public.utf8-plain-text</string>
+            </array>
+        </dict>
+    </array>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSHumanReadableCopyright</key>
+    <string>Software libre (EUPL-1.2). Los datos nunca salen de este Mac.</string>
+</dict>
+</plist>

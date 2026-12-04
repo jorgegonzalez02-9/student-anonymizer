@@ -1,0 +1,470 @@
+Mantener
+Nombre
+Vaciar
+Edad
+Hoja «%@»: hay alumnos en más de una fila (%@). Si son personas distintas con el mismo nombre, comparten código: añade algo que los distinga.
+[TELÉFONO]
+Hoja «%@», celda %@
+nombre del archivo o carpeta
+No se pudo leer el texto del archivo.
+Contraseña incorrecta.
+El archivo de la bóveda está dañado o no es válido.
+Esta bóveda se creó con una versión más nueva de la app.
+Ya existe una bóveda en esa ubicación.
+La contraseña debe tener al menos 8 caracteres.
+No se pudo generar la clave de cifrado.
+Error al procesar el archivo: %@
+Marca al menos una columna como «Nombre».
+El prefijo debe tener entre 1 y 6 letras (A-Z).
+Ya hay un alumno que se llama «%@».
+El nombre no puede estar vacío.
+no se puede abrir
+está protegido con contraseña
+propiedades del archivo
+página %d
+tiene demasiadas páginas escaneadas
+una página no se ha podido leer
+no se puede leer
+imagen
+La copia no puede guardarse encima ni dentro del original. Elige otro sitio.
+Ya existe «%@» en ese sitio. Elige otro nombre para no sobrescribir nada.
+formato que la app no puede leer
+texto
+la verificación final ha encontrado nombres en: %@
+enlace
+Contiene macros, que no se han revisado.
+Contiene objetos incrustados que no se han podido revisar.
+No se pudo abrir el documento (¿está dañado o protegido con contraseña?).
+gráfico incrustado
+No se pudo leer una parte del documento (%@).
+diapositiva %@
+notas de la diapositiva %@
+encabezado
+pie de página
+comentarios
+notas al pie
+documento
+DNI o NIE
+Teléfono
+Correo
+Cuenta bancaria
+Fecha de nacimiento
+[CORREO]
+[%d años]
+[FECHA]
+Los alumnos de este material aparecen con códigos como %@-001, %@-002… en lugar de su nombre.
+Mantén cada código exactamente igual, con su guion y sus ceros, y úsalo siempre que te refieras a un alumno.
+No inventes códigos nuevos, no los abrevies y no intentes adivinar a quién corresponden.
+No modifiques ni borres la columna %@.
+Si devuelves un archivo, conserva los códigos en la misma columna.
+Archivo anonimizado
+Archivo revelado
+Carpeta anonimizada
+Carpeta revelada
+Texto anonimizado
+Texto revelado
+Los archivos .xls antiguos no son compatibles. Ábrelo en Excel y guárdalo como .xlsx.
+Exporta el archivo de Numbers a Excel (.xlsx) o CSV.
+Formato no compatible. Usa .xlsx o .csv.
+No se pudo abrir «%@» como Excel. ¿Está dañado o protegido con contraseña?
+El archivo no parece un libro de Excel válido.
+No se encontró ninguna hoja de cálculo en el archivo.
+nombre de la hoja
+Hoja «%@», fórmulas y encabezados
+gráfico
+cuadros de texto
+tabla dinámica
+Contiene tablas dinámicas: se han vaciado y Excel las rehará al abrir el archivo.
+La app no puede leer archivos .%@. Usa Excel, CSV, Word, PowerPoint, PDF, texto o imágenes.
+Guardar la copia anonimizada
+Elige otro nombre: ese es el archivo original.
+Análisis cancelado.
+Se ha cancelado. No se ha guardado ninguna copia.
+Arrastra aquí un archivo o una carpeta
+Excel, CSV, Word, PowerPoint, texto, PDF, imágenes o una carpeta entera. Los nombres se sustituirán por códigos como ALU-001.
+Filas de datos: %d · Columnas: %d
+Hoja
+Fila de encabezados: %d
+Anonimizar y guardar…
+Añadir columna de respaldo cifrada
+Guarda cada nombre cifrado con tu contraseña dentro del propio archivo. Si algún día pierdes la bóveda, la app puede recuperar los nombres con ella. La IA no puede leerla.
+Ocultar DNI, teléfonos, correos, cuentas y fechas de nacimiento
+En todas las celdas, aunque la columna no se llame así. No se pueden revelar después.
+Buscar también personas que no están en la bóveda
+Padres, profesores o alumnos de otras clases. Puede equivocarse: siempre te pregunta.
+¿Qué hago con cada columna?
+«Nombre» identifica al alumno (puedes marcar Nombre y Apellidos). «Vaciar» borra datos que la IA no necesita. «Edad» cambia una fecha de nacimiento por los años.
+(sin encabezado)
+ej.: %@
+Las columnas %@ se unirán en un solo nombre. El código irá en la columna %@ y las demás quedarán vacías.
+Archivo anonimizado y verificado
+No lo compartas todavía: la verificación final ha encontrado nombres en estas partes del archivo.
+Alumnos en el archivo
+Nuevos en la bóveda
+Cambios en otras celdas y partes
+Datos personales ocultados
+Celdas vaciadas
+Fechas cambiadas por la edad
+Nombres dudosos que has dejado
+Columna de respaldo
+Revisa esto antes de compartir el archivo:
+Mostrar en Finder
+Archivos: %d · Carpetas: %d
+Archivo
+Analizando…
+Aprender nombres de las listas de Excel o CSV de la carpeta
+Si hay una lista con columnas como «Nombre» y «Apellidos», esos alumnos se añaden a la bóveda y la lista se anonimiza.
+Cada subcarpeta es un alumno
+Para carpetas organizadas así: «María López García», «Juan Pérez»… El nombre de cada subcarpeta de primer nivel se añade a la bóveda.
+Revisar también el contenido de los archivos
+Cambia los nombres dentro de Excel, CSV, Word, PowerPoint y archivos de texto.
+Se crea una copia. El original no se modifica.
+Crear copia anonimizada…
+Vista previa
+cambian de nombre
+se revisan por dentro
+nombres dudosos
+datos personales
+Se añadirá a la bóveda 1 alumno nuevo:
+Se añadirán a la bóveda %d alumnos nuevos:
+Comprueba que todos son alumnos: cualquier subcarpeta de primer nivel (por ejemplo «Material común») se trataría como un nombre.
+No se ha encontrado ningún código conocido en los nombres.
+Ningún nombre de archivo o carpeta contiene alumnos de la bóveda.
+… y %d más.
+Se ven nombres o datos personales en estos PDF o imágenes: no se copian.
+Se ven nombres o datos personales en estos PDF o imágenes, y se copian porque así lo has elegido.
+Se copian sin poder revisarlos. Ábrelos y comprueba que no llevan nombres:
+PDF o imágenes sin nombres detectados: %d. La letra manuscrita o borrosa puede escaparse: échales un vistazo.
+Detalles que conviene mirar:
+No se copian porque no se han podido revisar (podrían llevar nombres):
+Copia con nombres creada
+Copia anonimizada y verificada
+Nombres de archivo o carpeta cambiados
+Cambios dentro de los archivos
+Recuperados del respaldo cifrado
+Accesos directos omitidos
+Archivos ocultos omitidos
+Se copiaron sin cambios porque no se pudieron procesar:
+Anonimizador de Alumnos
+Ajustes
+Bóveda
+Bloquear
+Sección
+Bloquear la bóveda
+Elige un archivo o una carpeta
+Elegir
+Crear
+Elegir…
+Cambiar…
+Cerrar
+Clase (opcional), p. ej. 3ºB 2026-27
+Cancelar
+Copiar instrucciones para la IA
+Sustituir por %@
+Tapar con %@
+Dejar como está
+Varias decisiones
+Es otro alumno
+Añadir «%@» a la bóveda
+Ver menos
+Ver los %d y decidir uno a uno
+1 vez
+%d veces
+persona que no está en la bóveda
+puede ser 1 alumno
+puede ser %d alumnos
+Revisa los nombres dudosos
+Para todos:
+Tapar
+Dejar como están
+Propuesta de la app
+Aplicar y guardar…
+Restaurar una copia
+Crea tu bóveda
+Desbloquea tu bóveda
+Escribe la contraseña de «%@». Si ya había una bóveda en este Mac, se guarda aparte.
+La bóveda guarda, cifrada y solo en este Mac, qué código corresponde a cada alumno. Elige una contraseña segura.
+Introduce tu contraseña para trabajar con los nombres de tus alumnos.
+Contraseña
+Repite la contraseña
+Al menos 8 caracteres
+Mejor una frase de 14 o más
+Las dos contraseñas coinciden
+Si olvidas la contraseña no habrá forma de recuperar los nombres. Apúntala en un lugar seguro.
+Restaurar
+Crear bóveda
+Desbloquear
+Usar Touch ID
+Restaurar desde una copia de seguridad…
+Elige la copia de la bóveda (.json)
+No se ha podido usar Touch ID. Escribe la contraseña.
+Anonimizar
+Revelar
+Texto
+Alumnos
+Historial
+La bóveda está bloqueada.
+desbloquear la bóveda de alumnos
+No se pudo hacer la copia automática: %@
+El portapapeles no contiene texto
+Texto anonimizado en el portapapeles
+Nombres revelados en el portapapeles
+Hay nombres dudosos: revísalos en la app
+No hay ningún alumno conocido en el texto
+No hay ningún código conocido en el texto
+Instrucciones copiadas
+Guardar la copia con los nombres reales
+Carpeta
+Quitar la columna de respaldo cifrada
+Ya no hace falta en la versión con nombres. Antes de quitarla se usa para recuperar los alumnos que falten en la bóveda.
+Revelar nombres y guardar…
+Arrastra aquí lo que te devolvió la IA
+Este material se anonimizó con otra bóveda o con una contraseña anterior.
+Para no poner nombres equivocados, escribe la contraseña que usabas entonces.
+Contraseña anterior
+No se encontró ningún código conocido en el archivo.
+Nombres revelados
+Códigos sustituidos
+Alumnos distintos
+Abrir
+Este material se anonimizó con otra bóveda: los nombres se han tomado de su propio respaldo cifrado.
+Códigos que no están en tu bóveda (se han dejado igual). Puede que la IA se haya inventado alguno:
+Qué has anonimizado y revelado. Se guarda cifrado dentro de la bóveda y solo contiene códigos.
+Buscar archivo o alumno
+Fecha
+Acción
+Dudosos sin tapar
+Todavía no hay nada.
+Borrar historial…
+¿Borrar todo el historial?
+Borrar
+Los alumnos y sus códigos no se tocan. No se puede deshacer.
+Seguridad
+Desbloquear con Touch ID
+La contraseña se guarda cifrada con una clave del chip de seguridad de este Mac que solo se usa con tu huella. Si cambian las huellas registradas, se desactiva.
+Este Mac no tiene Touch ID o no está configurado.
+Bloquear tras no usarla
+1 minuto
+%d minutos
+Nunca
+Siempre se bloquea al bloquear la pantalla, al dormir el Mac o al cambiar de usuario.
+Contraseña de la bóveda
+Copias de seguridad automáticas
+Desactivadas
+Elige dónde guardar las copias cifradas (por ejemplo, en iCloud Drive o un USB)
+Desactivar
+Cada
+día
+semana
+mes
+Conservar las últimas %d
+Última copia
+Copiar ahora
+Las copias siguen cifradas con tu contraseña. Una copia se abre con la contraseña que tenías cuando se hizo.
+Exportar copia…
+Restaurar…
+Para restaurar una copia, bloquea la bóveda (⌘L) y elige «Restaurar desde una copia de seguridad».
+Acceso rápido
+Icono en la barra de menús
+La app sigue abierta al cerrar la ventana.
+Atajos de teclado en cualquier app
+⌃⌥⌘A anonimiza el portapapeles · ⌃⌥⌘R lo revela
+También puedes seleccionar texto en otra app y elegir Servicios › Anonimizar texto. Si no aparece, actívalo en Ajustes del Sistema › Teclado › Funciones rápidas de teclado › Servicios › Texto.
+Códigos
+Prefijo de los códigos nuevos
+Guardar
+Los códigos que ya existen no cambian.
+activar el desbloqueo con Touch ID
+Guarda una copia cifrada de tu bóveda
+Copia guardada en %@.
+Cambiar la contraseña
+Contraseña actual
+Contraseña nueva (8 caracteres o más)
+Repite la contraseña nueva
+Los archivos y copias que ya hayas creado siguen protegidos con la contraseña anterior: no la olvides del todo. Mientras tengas esta bóveda, la app los abre sin pedírtela.
+Cambiar
+Contraseña cambiada. Haz una copia de seguridad nueva.
+Tu bóveda
+Alumnos: %d · cifrada con AES-256 · solo en este Mac
+Clase
+Todas las clases
+Sin clase
+Buscar
+Código
+Clases
+Añadido
+Editar…
+Asignar a una clase…
+Son el mismo alumno: unir
+Borrar…
+Todavía no hay alumnos. Anonimiza tu primera lista y aparecerán aquí.
+Añadir
+Buscar duplicados…
+Borrar la clase…
+Asignar a una clase
+Asignar
+¿Borrar 1 alumno?
+¿Borrar %d alumnos?
+¿Borrar la clase «%@»?
+Sus códigos dejarán de poder revelarse con esta bóveda. No se puede deshacer.
+Alumnos que se borrarán (solo están en esta clase): %d. Alumnos que siguen en la bóveda, en sus otras clases: %d. Los códigos borrados dejarán de poder revelarse. No se puede deshacer.
+Borrar también las copias automáticas anteriores (%d)
+Si no, los alumnos borrados seguirán dentro de esas copias cifradas. Después se hace una copia nueva.
+Los archivos anonimizados con columna o carpeta de respaldo, y las copias que hayas exportado tú, también conservan sus nombres cifrados.
+Editar %@
+Añadir alumno
+También se le llama
+Pepe, Mª José (separados por comas)
+3ºB 2026-27 (separadas por comas)
+El código no cambia. Escribe «Apellidos, Nombre» si quieres indicar cuál es cuál.
+Posibles duplicados
+Al unir dos alumnos, los dos códigos siguen funcionando y se revelan con el nombre que elijas.
+No se ha encontrado ninguno.
+Unir
+Conservar «%@»
+Son distintos
+No hay texto seleccionado.
+No hay nada que cambiar en el texto
+Anonimizar portapapeles
+Revelar portapapeles
+Abrir Anonimizador
+Salir
+Copiado
+Modo
+Ocultar datos personales
+Buscar otras personas
+Texto original
+Pegar
+Para la IA
+Con nombres
+Copiar
+Aquí aparecerá el resultado.
+Datos personales ocultados: %d
+El texto con nombres se copia solo en este Mac, sin pasar por el portapapeles universal.
+Hoja «%@»: la fila de encabezados parece un alumno («%@»). Si la lista no tiene encabezados, pon la fila 0.
+Hoja «%@»: sin fila de encabezados no se puede añadir la columna de respaldo.
+Sin encabezados
+«%@» parece un alumno, no un encabezado. Si la lista no tiene encabezados, baja la fila de encabezados a 0.
+%d a mano
+Abrir el original
+Actualizar «%@» con lo marcado
+Al revelar saldrá %@
+Así quedará la copia
+Borrar el perfil «%@»
+Cambiar nombre
+Comentarios, gráficos y encabezados
+Contiene imágenes, vídeos o sonidos que no se han podido revisar (%d).
+Copia
+Copiarlos tal cual
+Deja igual los textos entre corchetes, como %@: son datos ocultos.
+El nombre del centro, un mote, una dirección… Escribe la etiqueta que verá la IA (por ejemplo, CENTRO) o el código de un alumno.
+En esta página de los demás PDF e imágenes
+En todas las páginas de este archivo
+Escribe al menos dos letras o números.
+Esos archivos se quedan fuera de la copia. De las demás fotos se quitan la ubicación y los demás datos ocultos.
+Etiqueta
+Gestionar perfiles…
+Guardar lo marcado como perfil…
+Guardar perfil
+Guardar…
+Imágenes incrustadas: %d, con nombres tapados en %d. La letra manuscrita o borrosa puede escaparse: échales un vistazo.
+La app no puede leer este formato.
+La app ya usa la etiqueta %@ para otra cosa. Elige otra.
+La añade a tus palabras y vuelve a preparar la copia
+La etiqueta %@ lleva el nombre de un alumno. Elige otra.
+La próxima vez que abras un archivo con las mismas columnas, aparecerán ya marcadas.
+La verificación final ha encontrado nombres en: %@
+Llevaba archivos adjuntos dentro: no se copian.
+Llevaba comentarios (%d): no se copian.
+Los nombres seguirán a la vista. De las fotos se quitan la ubicación y los demás datos ocultos.
+Nada (en negro)
+No copiarlos
+No hay cambios en esta hoja.
+No hay cambios.
+No la compartas todavía:
+No se copia: %@.
+No se copia: se ven nombres.
+No se recupera: otra palabra usa la misma etiqueta
+No tapar nunca
+No volver a preguntar por «%@»
+Nombre del perfil, p. ej. Notas de la plataforma
+OCULTO
+Original
+PDF e imágenes con nombres tapados. Échales un vistazo: la letra manuscrita puede escaparse.
+PDF e imágenes en los que se taparán nombres:
+PDF e imágenes en los que se vean nombres
+Palabra o frase
+Palabra que se ha quedado a la vista
+Palabras
+Palabras que la app confunde con alumnos: un autor, una calle, el nombre del centro. El nombre completo de un alumno se tapa siempre.
+Perfil guardado
+Perfil: %@
+Perfil: ninguno
+Perfiles
+Poner encima: %@
+Poner encima: nada
+Puedes pegar varias, una por línea
+Página %d de %d
+Página anterior
+Página siguiente
+Quitar
+Quitar de la lista
+Quitar «%@» de la lista
+Recuadro
+Recuadro puesto en los demás archivos
+Recuadro puesto en todas las páginas
+Recuadros añadidos a mano: %d. Haz clic en uno para cambiarlo.
+Recuerda qué hacer con las columnas de los archivos que se repiten
+Repetir
+Se aplican en todas partes: archivos, carpetas, PDF, imágenes y texto. Dan igual las mayúsculas, las tildes y los guiones. Se guardan cifradas en la bóveda.
+Se copia sin revisar: %@.
+Se copia tal cual, con los nombres a la vista.
+Se recupera al revelar
+Tamaño
+Tapar los nombres
+Tapar siempre
+Tapar siempre «%@»
+Todavía no hay ninguna.
+Todavía no se ha guardado nada. A la izquierda, tu original; a la derecha, la copia.
+Tus palabras
+Ver original y copia antes de guardar
+Ver solo lo que cambia
+Ya hay un perfil que se llama «%@».
+con cambios
+contiene demasiadas imágenes
+hay que mirarlo
+imagen %d
+imagen incrustada %@
+la app no puede guardar imágenes .%@
+no se copia
+no se ha podido guardar el PDF
+no se ha podido guardar la imagen
+no se ha podido tapar del todo un nombre
+se parece al nombre de un alumno (leído de una imagen)
+sin cambios
+vídeo, audio o foto sin procesar: puede llevar dentro la ubicación u otros datos
+«%@» es como se llama un alumno (%@): no se puede dejar a la vista.
+«%@» está en la otra lista. Quítala de allí primero.
+«%@» ya está en la lista.
+¿Falta algo?
+¿Se ve algún nombre, quizá escrito a mano? Arrastra por encima para taparlo.
+Cada página se convierte en una imagen con los nombres cubiertos por su código, y lleva debajo el texto para que la IA pueda leerlo. Conserva sus enlaces, formularios y marcadores, con los nombres cambiados. De las fotos se quitan la ubicación y los demás datos ocultos.
+Excel, CSV, Word, PowerPoint, texto, PDF, imágenes o una carpeta con códigos como ALU-001. Se guardará una copia con los nombres reales.
+Guardar cifrado lo que se tapa, para poder revelarlo
+La app buscará los códigos (ALU-001, ALU-002…) en nombres de archivos, hojas, celdas, textos, PDF e imágenes, aunque la IA los haya escrito con otro guion, y los cambiará por el nombre real. Lo que se tapó en un PDF o una imagen vuelve a verse tal cual si viaja cifrado dentro.
+La app no puede revelar archivos .%@. Usa Excel, CSV, Word, PowerPoint, texto, PDF o imágenes.
+PDF e imágenes que vuelven a verse tal cual
+Va dentro del propio PDF o imagen, cifrado con tu contraseña, como la columna de respaldo de Excel. La IA no puede leerlo. Al revelar, cada nombre vuelve a verse tal como estaba.
+campo «%@»
+marcadores
+La app no puede estar segura de estos casos. Elige qué hacer con cada uno. En Excel, Word y texto, lo que tapes con %@ no se podrá revelar después; en los PDF y las imágenes, sí.
+En cualquier parte del archivo. En los PDF y las imágenes se pueden revelar después; en lo demás, no.
+Cada teléfono, DNI, correo, IBAN, fecha de nacimiento o nombre tapado lleva su número, como [TELÉFONO-1], y se guarda cifrado en la bóveda para poder revelarlo.
+Datos tapados
+En cualquier parte del archivo. Cada dato lleva su número, como [TELÉFONO-1], y al revelar vuelve a ser el de antes.
+En todas las celdas, aunque la columna no se llame así. Cada dato lleva su número, como [TELÉFONO-1], y al revelar vuelve a ser el de antes.
+Guardados en la bóveda
+La app no puede estar segura de estos casos. Elige qué hacer con cada uno. Lo que tapes lleva su número, como [NOMBRE-1], y se puede revelar después.
+Las etiquetas de los archivos que ya hayas anonimizado dejarán de poder revelarse. Los números no se vuelven a usar. No se puede deshacer.
+Poder revelar los datos tapados
+¿Borrar los datos tapados guardados?

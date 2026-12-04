@@ -15,8 +15,9 @@ concurrency:
 
 jobs:
   test:
-    name: Build and test
-    runs-on: macos-26
+    name: Build and test (macOS 26, Intel)
+    # Apple silicon runners are often short of capacity; the Intel ones start reliably.
+    runs-on: macos-26-intel
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v7

@@ -123,12 +123,13 @@ final class MatchTests: TempCase {
         XCTAssertEqual(r.unknownCodes, ["ALU-0011", "ALU-099"])
     }
 
-    func testPeopleDetection() {
+    func testPeopleDetection() throws {
         let r = Redactor(students: [maria], policy: RedactionPolicy(detectPeople: true))
         let out = r.replace(in: "Ayer hablé con Laura Martínez sobre ALU-001 y con María López García.").0
         XCTAssertTrue(out.contains("con ALU-001."))
-        XCTAssertTrue(r.findings.contains { $0.kind == .person && $0.word == "Laura Martínez" })
         XCTAssertFalse(r.findings.contains { $0.word.contains("ALU") })
+        try XCTSkipUnless(Redactor.canDetectPeople, "Este Mac no tiene el reconocimiento de nombres de macOS")
+        XCTAssertTrue(r.findings.contains { $0.kind == .person && $0.word == "Laura Martínez" })
     }
 
     func testRolesSuggestion() {

@@ -304,6 +304,10 @@ public final class Redactor: TextReplacer {
         }
     }
 
+    /// Si macOS sabe reconocer nombres de persona en este Mac. El modelo viene con el sistema,
+    /// pero algunas instalaciones (como las máquinas virtuales de integración continua) no lo traen.
+    public static let canDetectPeople = !people(in: "Ayer hablé con Laura Martínez sobre el examen.").isEmpty
+
     static func people(in text: String) -> [Range<String.Index>] {
         let tagger = NLTagger(tagSchemes: [.nameType])
         tagger.string = text
